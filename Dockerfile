@@ -9,7 +9,7 @@ COPY requirements.txt .
 RUN pip install -r requirements.txt
 
 COPY .streamlit/ .streamlit/
-COPY calc.py streamlit_app.py ./
+COPY calc.py ui.py streamlit_app.py ./
 # Files copied from the NAS share land root-owned 770; let the app user read them.
 RUN chmod -R a+rX,go-w /app
 

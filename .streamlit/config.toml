@@ -7,5 +7,30 @@ toolbarMode = "viewer"
 [server]
 headless = true
 
+# Light and dark both defined, so the app follows the device (or the ⋮ menu's choice).
+# Headings use Familjen Grotesk, like the Homarr board; the body uses DM Sans.
 [theme]
+font = "DM Sans:https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap, sans-serif"
+headingFont = "Familjen Grotesk:https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500..700&display=swap, sans-serif"
+baseRadius = "0.6rem"
+showWidgetBorder = true
+
+[theme.light]
 primaryColor = "#005DAA"
+backgroundColor = "#F6F8FB"
+secondaryBackgroundColor = "#E9EEF5"
+textColor = "#16202C"
+borderColor = "#D5DCE6"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+
+[theme.dark]
+primaryColor = "#4C9BE8"
+backgroundColor = "#0D1520"
+secondaryBackgroundColor = "#172232"
+textColor = "#E4E9F0"
+borderColor = "#2A3749"
+
+[theme.dark.sidebar]
+backgroundColor = "#111B28"
